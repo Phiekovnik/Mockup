@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contribution Assessment & Talent Review Form</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #F4F6F9;
+        font-family: "Segoe UI", Arial, sans-serif;
+        padding: 40px;
+        color: #2f2f2f;
+    }
+
+    .container {
+        max-width: 1050px;
+        margin: auto;
+        background: #ffffff;
+        border-radius: 6px;
+        padding: 32px;
+        border: 1px solid #d4d9e2;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 28px;
+        margin-bottom: 25px;
+        color: #0A6ED1;
+        font-weight: 600;
+    }
+
+    /* -------- SAP-style TABS -------- */
+
+    .tabs {
+        display: flex;
+        border-bottom: 2px solid #d7dde5;
+        margin-bottom: 20px;
+    }
+
+    .tab {
+        padding: 14px 22px;
+        cursor: pointer;
+        color: #4c4c4c;
+        font-weight: 600;
+        border-bottom: 3px solid transparent;
+        transition: 0.2s;
+    }
+
+    .tab.active {
+        border-bottom: 3px solid #0A6ED1;
+        color: #0A6ED1;
+    }
+
+    .tab:hover {
+        background: #eef3f8;
+    }
+
+    .tab-content {
+        display: none;
+        animation: fadeIn 0.2s ease-in;
+    }
+
+    .tab-content.active {
+        display: block;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; } to { opacity: 1; }
+    }
+
+    /* -------- SAP-style SECTIONS -------- */
+
+    .section-tile {
+        border: 1px solid #d4d9e2;
+        background: #ffffff;
+        border-radius: 6px;
+        padding: 18px 20px;
+        margin-bottom: 25px;
+    }
+
+    .section-title {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #0A6ED1;
+    }
+
+    /* -------- INPUTS -------- */
+
+    .field-label {
+        font-weight: 600;
+        margin-top: 15px;
+        margin-bottom: 6px;
+        display: block;
+        font-size: 15px;
+    }
+
+    textarea {
+        width: 100%;
+        height: 90px;
+        border-radius: 4px;
+        border: 1px solid #c8ced8;
+        padding: 10px;
+        font-size: 14px;
+        resize: vertical;
+    }
+
+    select {
+        width: 280px;
+        padding: 10px;
+        border-radius: 4px;
+        border: 1px solid #c8ced8;
+        background: #ffffff;
+        font-size: 14px;
+    }
+
+    /* -------- GOALS SECTION -------- */
+
+    .goals-box {
+        background: #F7FBFF;
+        border: 1px solid #cfe2f3;
+        padding: 14px;
+        border-left: 4px solid #0A6ED1;
+        border-radius: 4px;
+        margin-bottom: 18px;
+    }
+
+    .goal-item {
+        background: #ffffff;
+        border: 1px solid #dde4ed;
+        padding: 10px;
+        border-radius: 4px;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Contribution Assessment &amp; Talent Review Form</h1>
+
+    <div class="tabs">
+        <div class="tab active" onclick="openTab('self', event)">Employee Self‑Assessment</div>
+        <div class="tab" onclick="openTab('manager', event)">Manager Assessment</div>
+        <div class="tab" onclick="openTab('trInput', event)">Talent Review Input</div>
+    </div>
+
+    <!-- EMPLOYEE TAB -->
+    <div id="self" class="tab-content active">
+
+        <div class="section-tile">
+            <div class="section-title">Goals (View Only)</div>
+            <div class="goals-box">
+                <div class="goal-item">🎯 Improve customer response time by 20%</div>
+                <div class="goal-item">🎯 Lead implementation of the new CRM module</div>
+                <div class="goal-item">🎯 Reduce operational errors by 10%</div>
+            </div>
+        </div>
+
+        <div class="section-tile">
+            <div class="section-title">Employee Self‑Assessment</div>
+
+            <label class="field-label">What were my most meaningful contributions and the impact of my work?</label>
+            <textarea></textarea>
+
+            <label class="field-label">How did I show effective behaviors in how I worked, collaborated, and contributed this year?</label>
+            <textarea></textarea>
+
+            <label class="field-label">Where have I made meaningful progress, and where do I see opportunities to grow further?</label>
+            <textarea></textarea>
+        </div>
+    </div>
+
+    <!-- MANAGER TAB -->
+    <div id="manager" class="tab-content">
+
+        <div class="section-tile">
+            <div class="section-title">Goals (View Only)</div>
+            <div class="goals-box">
+                <div class="goal-item">🎯 Improve customer response time by 20%</div>
+                <div class="goal-item">🎯 Lead implementation of the new CRM module</div>
+                <div class="goal-item">🎯 Reduce operational errors by 10%</div>
+            </div>
+        </div>
+
+        <div class="section-tile">
+            <div class="section-title">Manager Assessment</div>
+
+            <label class="field-label">What were the employee’s most meaningful contributions this year, and what impact did they have on business results?</label>
+            <textarea></textarea>
+
+            <label class="field-label">How consistently did the employee demonstrate the expected leadership and performance behaviors for their role level?</label>
+            <textarea></textarea>
+
+            <label class="field-label">How has the employee grown this year, and what are the most important opportunities to strengthen performance going forward?</label>
+            <textarea></textarea>
+
+            <label class="field-label">Overall Rating</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Does Not Meet Expectations</option>
+                <option>Meets Expectations</option>
+                <option>Exceeds Expectations</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- TALENT REVIEW INPUT -->
+    <div id="trInput" class="tab-content">
+
+        <div class="section-tile">
+            <div class="section-title">Talent Review Input</div>
+
+            <label class="field-label">Trending Performance</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label class="field-label">Potential</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label class="field-label">Risk of Loss</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label class="field-label">Impact of Loss</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label class="field-label">Potential Reason for Loss</label>
+            <select>
+                <option value="">Select…</option>
+                <option>Compensation</option>
+                <option>Career Growth</option>
+                <option>Leadership Relationship</option>
+                <option>Work-Life Balance</option>
+                <option>Personal Reasons</option>
+            </select>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function openTab(tabId, ev) {
+    document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
+    document.querySelectorAll(".tab").forEach(el => el.classList.remove("active"));
+
+    document.getElementById(tabId).classList.add("active");
+    if (ev && ev.target) ev.target.classList.add("active");
+}
+</script>
+
+</body>
+</html>
